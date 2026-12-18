@@ -1,34 +1,38 @@
 import type { ProjectItem } from "@/types/content";
 
-/** Cover images: Unsplash (awesome-web-design → Images) */
+/**
+ * Illustrative sector stories only — not claimed completed client cases.
+ * Real project names, areas and outcomes: update when H2Q provides records.
+ * Cover images: Unsplash (awesome-web-design → Images).
+ */
 export const projects: ProjectItem[] = [
   {
     slug: "nha-xuong-logistics-binh-duong",
     title: {
-      vi: "Nhà xưởng logistics Bình Dương",
-      en: "Logistics factory — Binh Duong",
+      vi: "Nhà xưởng logistics (minh họa)",
+      en: "Logistics factory (illustrative)",
     },
     summary: {
-      vi: "Mở rộng công suất kho vận trong lịch vận hành không gián đoạn.",
-      en: "Warehouse capacity expansion without interrupting operations.",
+      vi: "Kiểu dự án mở rộng kho khi dây chuyền vẫn phải chạy.",
+      en: "A typical expansion while the live line must keep running.",
     },
     problem: {
-      vi: "Chủ đầu tư cần tăng diện tích sàn trong khi dây chuyền hiện hữu vẫn chạy.",
-      en: "The owner needed more floor area while the live line kept running.",
+      vi: "Chủ đầu tư cần thêm diện tích sàn mà không dừng vận hành hiện hữu.",
+      en: "The owner needs more floor area without stopping current operations.",
     },
     work: {
-      vi: "H2Q tách giai thi công theo ca, tăng cường an toàn ranh giới và điều phối MEP song song kết cấu.",
-      en: "H2Q phased works by shift, tightened boundary HSE and coordinated MEP in parallel with structure.",
+      vi: "Tách giai đoạn theo ca, siết ranh giới an toàn, điều phối MEP song song với kết cấu.",
+      en: "Phase works by shift, tighten safety boundaries, coordinate MEP in parallel with structure.",
     },
     outcome: {
-      vi: "Bàn giao đúng mốc mùa cao điểm; giảm xung đột hiện trường giữa thầu phụ.",
-      en: "Handed over on the peak-season milestone; fewer trade clashes on site.",
+      vi: "Giảm xung đột giữa các thầu phụ; tiến độ neo theo mốc vận hành đã chốt.",
+      en: "Fewer trade clashes; schedule anchored to locked operating milestones.",
     },
     sector: { vi: "Nhà xưởng & logistics", en: "Factories & logistics" },
     pillars: ["design", "build", "pm"],
-    location: { vi: "Bình Dương", en: "Binh Duong" },
-    year: 2025,
-    areaM2: 18500,
+    location: { vi: "Bình Dương (minh họa)", en: "Binh Duong (illustrative)" },
+    year: null,
+    areaM2: null,
     valueLabel: { vi: "Gói tổng thầu", en: "Main contract package" },
     coverImage:
       "https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=1600&q=80",
@@ -37,30 +41,30 @@ export const projects: ProjectItem[] = [
   {
     slug: "van-phong-doanh-nghiep-quan-1",
     title: {
-      vi: "Trụ sở văn phòng Quận 1",
-      en: "Headquarters office — District 1",
+      vi: "Trụ sở văn phòng (minh họa)",
+      en: "Headquarters office (illustrative)",
     },
     summary: {
-      vi: "Cải tạo hạng mục kết cấu nhẹ và hoàn thiện cho không gian làm việc.",
-      en: "Light structural upgrade and fit-out for a working HQ.",
+      vi: "Kiểu cải tạo kết cấu nhẹ và hoàn thiện cho không gian làm việc.",
+      en: "A typical light structural upgrade and fit-out for a working HQ.",
     },
     problem: {
-      vi: "Không gian cũ không còn phù hợp mật độ nhân sự và tiêu chuẩn vận hành.",
-      en: "The existing floorplate no longer matched headcount or ops standards.",
+      vi: "Mặt bằng cũ không còn khớp mật độ nhân sự và tiêu chuẩn vận hành.",
+      en: "The existing floorplate no longer matches headcount or ops standards.",
     },
     work: {
-      vi: "Thiết kế lại công năng, thi công ca đêm, quản lý thay đổi nội thất chặt.",
-      en: "Replanned programme, night-shift build and tight FF&E change control.",
+      vi: "Thiết kế lại công năng, thi công ca đêm khi cần, kiểm soát thay đổi nội thất chặt.",
+      en: "Replan the programme, night-shift build when needed, tight FF&E change control.",
     },
     outcome: {
-      vi: "Đưa vào sử dụng đúng kỳ họp HĐQT; chi phí phát sinh nằm dưới ngưỡng đã khóa.",
-      en: "Occupied before the board meeting; variation cost stayed under the locked cap.",
+      vi: "Đưa vào dùng theo lịch đã khóa; phát sinh đi qua bước duyệt trước khi làm.",
+      en: "Occupy to a locked date; variations approved before work starts.",
     },
     sector: { vi: "Văn phòng & trụ sở", en: "Offices & headquarters" },
     pillars: ["design", "build"],
-    location: { vi: "TP. Hồ Chí Minh", en: "Ho Chi Minh City" },
-    year: 2024,
-    areaM2: 4200,
+    location: { vi: "TP. Hồ Chí Minh (minh họa)", en: "Ho Chi Minh City (illustrative)" },
+    year: null,
+    areaM2: null,
     valueLabel: { vi: "Thiết kế + thi công", en: "Design + build" },
     coverImage:
       "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1600&q=80",
@@ -69,30 +73,30 @@ export const projects: ProjectItem[] = [
   {
     slug: "showroom-thuong-mai-ha-noi",
     title: {
-      vi: "Showroom thương mại Hà Nội",
-      en: "Commercial showroom — Hanoi",
+      vi: "Showroom thương mại (minh họa)",
+      en: "Commercial showroom (illustrative)",
     },
     summary: {
-      vi: "Đồng bộ mặt dựng và MEP cho lịch khai trương cố định.",
-      en: "Facade and MEP aligned to a fixed opening date.",
+      vi: "Kiểu dự án đồng bộ mặt dựng và MEP với lịch khai trương cố định.",
+      en: "A typical facade–MEP alignment to a fixed opening date.",
     },
     problem: {
-      vi: "Lịch marketing đã khóa trong khi hồ sơ kỹ thuật còn thiếu đồng bộ.",
-      en: "Marketing date was locked while technical docs were still misaligned.",
+      vi: "Ngày marketing đã khóa trong khi hồ sơ kỹ thuật còn chưa đồng bộ.",
+      en: "The marketing date is locked while technical documents are still misaligned.",
     },
     work: {
-      vi: "H2Q PM điều phối tư vấn và thầu phụ; chốt interface hàng tuần.",
-      en: "H2Q PM coordinated consultants and trades with weekly interface locks.",
+      vi: "PM điều phối tư vấn và thầu phụ; chốt giao diện kỹ thuật theo nhịp tuần.",
+      en: "PM coordinates consultants and trades; lock technical interfaces on a weekly rhythm.",
     },
     outcome: {
-      vi: "Khai trương đúng ngày; giảm rework mặt dựng.",
-      en: "Opened on the announced day; less facade rework.",
+      vi: "Khai trương theo ngày đã công bố; giảm phải làm lại mặt dựng.",
+      en: "Open on the announced day; less facade rework.",
     },
     sector: { vi: "Thương mại & showroom", en: "Retail & showrooms" },
     pillars: ["pm", "build"],
-    location: { vi: "Hà Nội", en: "Hanoi" },
-    year: 2024,
-    areaM2: 2100,
+    location: { vi: "Hà Nội (minh họa)", en: "Hanoi (illustrative)" },
+    year: null,
+    areaM2: null,
     valueLabel: { vi: "PM + thi công", en: "PM + construction" },
     coverImage:
       "https://images.unsplash.com/photo-1541888946425-d81bb19240f5?auto=format&fit=crop&w=1600&q=80",

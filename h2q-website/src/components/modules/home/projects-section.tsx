@@ -41,7 +41,10 @@ export function ProjectsSection({ locale }: { locale: Locale }) {
               </div>
               <div className="p-5">
                 <p className="text-xs tracking-wide text-muted uppercase">
-                  {project.sector[locale]} · {project.year}
+                  {project.sector[locale]}
+                  {project.year != null
+                    ? ` · ${project.year}`
+                    : ` · ${copy.pages.caseStudy.pending}`}
                 </p>
                 <h3 className="mt-2 font-display text-xl font-semibold text-foreground">
                   {project.title[locale]}

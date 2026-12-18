@@ -4,16 +4,16 @@ export const posts: PostItem[] = [
   {
     slug: "kiem-soat-tien-do-chu-dau-tu",
     title: {
-      vi: "Kiểm soát tiến độ: 5 nội dung chủ đầu tư nên yêu cầu mỗi tuần",
-      en: "Schedule control: 5 items owners should request every week",
+      vi: "Kiểm soát tiến độ: 5 nội dung nên hỏi mỗi tuần",
+      en: "Schedule control: 5 items worth asking every week",
     },
     excerpt: {
-      vi: "Báo cáo ngắn theo mốc, ảnh hiện trường và danh mục rủi ro còn mở — đủ để ra quyết định.",
-      en: "A short milestone report, site photos and an open risk list — enough to decide.",
+      vi: "Một báo cáo ngắn theo mốc, ảnh hiện trường và danh mục rủi ro còn mở — đủ để quyết định.",
+      en: "A short milestone note, site photos and an open risk list — enough to decide.",
     },
     body: {
-      vi: "Chủ đầu tư không cần hệ thống theo dõi phức tạp để nắm tiến độ. Một báo cáo tuần gồm tỷ lệ hoàn thành theo gói thầu, ảnh hiện trường có chú thích, và danh mục rủi ro còn mở (kèm người phụ trách) đã giảm được nhiều bất ngờ lúc nghiệm thu.\n\nH2Q dùng cùng khung báo cáo này trên các gói thiết kế, thi công và quản lý dự án, để ban quản lý và hiện trường đọc cùng một bộ thông tin.\n\nNăm nội dung nên có trong báo cáo tuần: (1) tỷ lệ hoàn thành theo gói, (2) mốc 14 ngày tới, (3) ảnh có chú thích, (4) phát sinh đang chờ duyệt, (5) rủi ro còn mở kèm hạn xử lý.",
-      en: "Owners do not need a complex tracking system to follow progress. A weekly note with completion by package, captioned site photos and an open risk list (with owners) already cuts many surprises at acceptance.\n\nH2Q uses the same reporting frame across design, construction and project management so management and site read one information set.\n\nFive items every weekly note should include: (1) completion by package, (2) next-14-day milestones, (3) captioned photos, (4) pending variations, (5) open risks with due dates.",
+      vi: "Chủ đầu tư không cần hệ thống theo dõi phức tạp để nắm tiến độ. Mỗi tuần chỉ cần: tỷ lệ hoàn thành theo gói, ảnh hiện trường có chú thích, và rủi ro còn mở kèm người phụ trách. Vậy là đã giảm nhiều bất ngờ lúc nghiệm thu.\n\nH2Q dùng cùng khung báo cáo này trên các gói thiết kế, thi công và quản lý dự án — để ban quản lý và hiện trường đọc chung một bộ thông tin.\n\nNăm nội dung nên có: (1) tỷ lệ hoàn thành theo gói, (2) mốc 14 ngày tới, (3) ảnh có chú thích, (4) phát sinh đang chờ duyệt, (5) rủi ro còn mở kèm hạn xử lý.",
+      en: "Owners do not need a complex tracker to follow progress. Each week, ask for completion by package, captioned site photos and open risks with named owners. That alone cuts many surprises at acceptance.\n\nH2Q uses the same reporting frame across design, construction and project management so management and site read one information set.\n\nFive items every weekly note should include: (1) completion by package, (2) next-14-day milestones, (3) captioned photos, (4) pending variations, (5) open risks with due dates.",
     },
     coverImage:
       "https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=1400&q=80",
@@ -23,7 +23,7 @@ export const posts: PostItem[] = [
   {
     slug: "thiet-ke-kha-thi-thi-cong",
     title: {
-      vi: "Thiết kế thi công được: chi phí thường tiết kiệm ở đâu",
+      vi: "Thiết kế thi công được: tiền thường tiết kiệm ở đâu",
       en: "Buildable design: where cost is usually saved",
     },
     excerpt: {
@@ -31,7 +31,7 @@ export const posts: PostItem[] = [
       en: "Early MEP–structure interface review usually costs less than site rework.",
     },
     body: {
-      vi: "Chi phí lớn thường phát sinh khi hồ sơ nhìn ổn nhưng khó thi công. H2Q ưu tiên chốt giao diện sớm, giảm va chạm giữa kết cấu và MEP trước khi đổ bê tông hoặc đặt hàng thiết bị dài ngày.\n\nMột buổi rà soát va chạm (clash review) đúng thời điểm có thể tiết kiệm nhiều ngày sửa chữa. Vì vậy thiết kế cần gắn với lịch mua sắm và trình tự thi công ngay từ phương án.",
+      vi: "Chi phí lớn hay xuất hiện khi hồ sơ nhìn ổn nhưng khó thi công. H2Q ưu tiên chốt giao diện sớm — giảm va chạm giữa kết cấu và MEP trước khi đổ bê tông hoặc đặt hàng thiết bị dài ngày.\n\nMột buổi rà soát va chạm (clash review) đúng lúc có thể tiết kiệm nhiều ngày sửa chữa. Vì vậy thiết kế cần gắn với lịch mua sắm và trình tự thi công ngay từ phương án đầu.",
       en: "Large cost often appears when drawings look fine but are hard to build. H2Q locks interfaces early so structure and MEP clash less before concrete pours or long-lead orders.\n\nOne timely clash review can save many days of repair. That is why design should connect to procurement and build sequence from the first option.",
     },
     coverImage:
@@ -50,7 +50,7 @@ export const posts: PostItem[] = [
       en: "Strong safety protects workers and limits sudden site stoppages.",
     },
     body: {
-      vi: "Tai nạn hoặc sự cố an toàn không chỉ là rủi ro pháp lý — còn cắt đứt tiến độ và làm mất niềm tin giữa các bên. H2Q đưa an toàn vào cùng nhịp báo cáo với tiến độ: điểm nóng, biện pháp đã áp dụng, người chịu trách nhiệm.\n\nChủ đầu tư nên hỏi mỗi tuần: có near-miss nào? Biện pháp nào đã khóa? Ai phụ trách hành động?\n\nKhi an toàn được theo dõi như chỉ số vận hành, hiện trường ổn định hơn và bàn giao ít bất ngờ hơn.",
+      vi: "Sự cố an toàn không chỉ là rủi ro pháp lý — còn cắt tiến độ và làm mất niềm tin giữa các bên. H2Q đưa an toàn vào cùng nhịp báo cáo với tiến độ: điểm nóng, biện pháp đã áp dụng, người chịu trách nhiệm.\n\nChủ đầu tư nên hỏi mỗi tuần: có near-miss nào? Biện pháp nào đã khóa? Ai phụ trách hành động?\n\nKhi an toàn được theo dõi như chỉ số vận hành, hiện trường ổn định hơn và bàn giao ít bất ngờ hơn.",
       en: "Incidents are not only legal risk — they cut schedule and trust between parties. H2Q puts safety into the same reporting rhythm as progress: hotspots, controls applied, named owners.\n\nOwners should ask each week: any near-misses? Which controls are locked? Who owns the action?\n\nWhen safety is tracked like an operating measure, sites stay steadier and handover surprises drop.",
     },
     coverImage:
@@ -61,7 +61,7 @@ export const posts: PostItem[] = [
   {
     slug: "change-control-chu-dau-tu",
     title: {
-      vi: "Kiểm soát phát sinh: giữ ngân sách khi yêu cầu thay đổi xuất hiện",
+      vi: "Kiểm soát phát sinh: giữ ngân sách khi yêu cầu đổi",
       en: "Variation control: protect budget when change requests appear",
     },
     excerpt: {
@@ -69,7 +69,7 @@ export const posts: PostItem[] = [
       en: "Without a variation step, every “small” request can become real cost.",
     },
     body: {
-      vi: "Thay đổi trong dự án là bình thường. Mất kiểm soát mới là vấn đề. H2Q áp dụng bước duyệt phát sinh: mô tả tác động tiến độ–chi phí–chất lượng trước khi thi công phần đổi.\n\nChủ đầu tư xác nhận tác động trước khi triển khai — không ký sau khi đã làm xong. Cách này giữ minh bạch và giảm tranh chấp cuối kỳ.",
+      vi: "Thay đổi trong dự án là bình thường. Mất kiểm soát mới là vấn đề. H2Q áp dụng bước duyệt phát sinh: mô tả tác động tiến độ–chi phí–chất lượng trước khi thi công phần đổi.\n\nChủ đầu tư xác nhận tác động trước khi làm — không ký sau khi đã xong. Cách này giữ minh bạch và giảm tranh chấp cuối kỳ.",
       en: "Change on projects is normal. Losing control is the problem. H2Q runs a variation step: schedule–cost–quality impact before the changed work starts.\n\nOwners acknowledge impact before execution — not after. That transparency cuts end-of-project disputes.",
     },
     coverImage:
@@ -88,8 +88,8 @@ export const posts: PostItem[] = [
       en: "Shift phasing, safety boundaries and MEP parallel to structure are the key points.",
     },
     body: {
-      vi: "Nhiều chủ đầu tư logistics phải mở rộng khi dây chuyền vẫn chạy. H2Q tách pha theo ca, tăng cường ranh giới an toàn và điều phối MEP song song kết cấu để giảm xung đột giữa các thầu phụ.\n\nBài học thực tế: lịch vận hành/marketing phải vào master schedule như ràng buộc cứng — không để ở mức “cố gắng đạt”.",
-      en: "Many logistics owners expand while production lines stay live. H2Q phases by shift, tightens safety boundaries and coordinates MEP in parallel with structure to cut trade clashes.\n\nPractical lesson: ops/marketing dates belong in the master schedule as hard constraints — not as hopes.",
+      vi: "Nhiều chủ đầu tư logistics phải mở rộng khi dây chuyền vẫn chạy. Cách làm thực tế: tách pha theo ca, siết ranh giới an toàn, điều phối MEP song song kết cấu để giảm xung đột giữa thầu phụ.\n\nBài học: lịch vận hành/marketing phải vào master schedule như ràng buộc cứng — không để ở mức “cố gắng đạt”.",
+      en: "Many logistics owners expand while production lines stay live. A practical approach: phase by shift, tighten safety boundaries and coordinate MEP in parallel with structure to cut trade clashes.\n\nPractical lesson: ops/marketing dates belong in the master schedule as hard constraints — not as hopes.",
     },
     coverImage:
       "https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&w=1400&q=80",
@@ -118,7 +118,7 @@ export const posts: PostItem[] = [
   {
     slug: "fit-out-dung-lich-khai-truong",
     title: {
-      vi: "Fit-out đúng lịch mở cửa: quản lý danh mục tồn theo zone",
+      vi: "Fit-out đúng lịch mở cửa: quản lý danh mục tồn theo khu",
       en: "Fit-out on the opening date: manage defects by zone",
     },
     excerpt: {
@@ -126,7 +126,7 @@ export const posts: PostItem[] = [
       en: "Opening day needs to be usable — not “almost done”.",
     },
     body: {
-      vi: "H2Q khóa mẫu vật liệu sớm, chia danh mục tồn theo zone/phòng, và lịch vệ sinh–bàn giao từng khu. Cách này giảm hạng mục tồn kéo dài sau khi đưa vào sử dụng.\n\nChủ đầu tư nên duyệt mẫu một lần rõ ràng, rồi giữ kỷ luật thay đổi để lịch không bị vỡ.",
+      vi: "H2Q khóa mẫu vật liệu sớm, chia danh mục tồn theo khu/phòng, và lịch vệ sinh–bàn giao từng khu. Cách này giảm hạng mục tồn kéo dài sau khi đưa vào sử dụng.\n\nChủ đầu tư nên duyệt mẫu một lần rõ ràng, rồi giữ kỷ luật thay đổi để lịch không bị vỡ.",
       en: "H2Q locks samples early, splits defect lists by zone/room, and cleans–hands over by area. That reduces lingering defects after occupation.\n\nOwners should approve samples once clearly, then hold change discipline so the date holds.",
     },
     coverImage:
@@ -137,8 +137,8 @@ export const posts: PostItem[] = [
   {
     slug: "ban-giao-closing-package",
     title: {
-      vi: "Hồ sơ bàn giao: công trình cần hoàn công và bảo hành rõ ràng",
-      en: "Handover documents: buildings need clear as-builts and warranties",
+      vi: "Hồ sơ bàn giao: cần hoàn công và bảo hành rõ",
+      en: "Handover documents: clear as-builts and warranties",
     },
     excerpt: {
       vi: "As-built, bảo hành và O&M ảnh hưởng chi phí vận hành nhiều năm sau.",
@@ -183,8 +183,8 @@ export const posts: PostItem[] = [
       en: "Problem–work–result case studies and a clear process usually help more than slogans.",
     },
     body: {
-      vi: "Khi so sánh nhà thầu thiết kế–thi công, chủ đầu tư thường cần bằng chứng: dự án thật, quy trình làm việc, chứng nhận, và cách báo cáo tiến độ. Website H2Q được dựng quanh các nội dung đó.\n\nNếu đang so sánh đối tác, nên hỏi: có case study đủ ba phần vấn đề–việc làm–kết quả không? Báo cáo tiến độ gồm những gì? Bàn giao gồm những hồ sơ nào?",
-      en: "When comparing design–build contractors, owners usually need proof: real projects, working process, credentials and how progress is reported. The H2Q site is built around those contents.\n\nIf you are comparing partners, ask: are there problem–work–result cases? What does progress reporting include? Which documents come with handover?",
+      vi: "Khi so sánh nhà thầu thiết kế–thi công, chủ đầu tư thường cần bằng chứng: dự án thật, quy trình làm việc, chứng nhận, và cách báo cáo tiến độ. Website H2Q được dựng quanh các nội dung đó — và sẽ bổ sung hồ sơ dự án thật khi sẵn sàng.\n\nNếu đang so sánh đối tác, nên hỏi: có case study đủ ba phần vấn đề–việc làm–kết quả không? Báo cáo tiến độ gồm những gì? Bàn giao gồm những hồ sơ nào?",
+      en: "When comparing design–build contractors, owners usually need proof: real projects, working process, credentials and how progress is reported. The H2Q site is built around those contents — and will add real project records when ready.\n\nIf you are comparing partners, ask: are there problem–work–result cases? What does progress reporting include? Which documents come with handover?",
     },
     coverImage:
       "https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=1400&q=80",

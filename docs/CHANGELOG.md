@@ -6,6 +6,12 @@ Format: `## YYYY-MM-DD` → bullet ngắn (thêm / sửa / xóa + lý do).
 
 ---
 
+## 2026-12-18
+
+- Viết lại copy public VI/EN (site, services, projects, posts, about timeline, metadata): giọng tự nhiên hơn, headline ngắn; bỏ số liệu/chứng nhận bịa (stats → số cấu trúc site; dự án minh họa; timeline theo giai đoạn năng lực).
+- Giữ brand khóa: legal name, lockup, tagline, hotline, địa chỉ, website; placeholder `[H2Q:…]` cho năm thành lập / ISO / bảo hiểm khi chưa có hồ sơ.
+- Footer + case study labels đưa vào `site.ts`; project year/area cho phép null (“Đang cập nhật”).
+
 ## 2026-11-05
 
 - Logo light-on-dark mới (white + đỏ, PNG trong suốt) từ `h2q-logo-white-source.jpg`; header/footer dùng mark trắng trên nền tối.

@@ -11,16 +11,16 @@ export const services: ServiceItem[] = [
     pillar: "design",
     title: { vi: "Thiết kế kiến trúc & kỹ thuật", en: "Architecture & engineering design" },
     headline: {
-      vi: "Hồ sơ thiết kế gắn với thi công và ngân sách đầu tư",
-      en: "Design documents aligned with construction and investment budget",
+      vi: "Hồ sơ thiết kế gắn với thi công và ngân sách",
+      en: "Design that matches construction and budget",
     },
     summary: {
-      vi: "Làm rõ công năng, chi phí vòng đời và giao diện giữa các bộ môn trước khi triển khai thi công.",
-      en: "Clarify function, life-cycle cost and discipline interfaces before construction starts.",
+      vi: "Làm rõ công năng, chi phí và giao diện giữa các bộ môn trước khi thi công.",
+      en: "Clarify function, cost and discipline interfaces before construction starts.",
     },
     body: {
-      vi: "H2Q nhận gói thiết kế từ brief đầu tư đến hồ sơ thi công (IFC). Mỗi phương án được kiểm tra khả năng thi công, giao diện kết cấu–MEP, lịch mua vật tư dài ngày và chi phí vận hành sau này. Mục tiêu là hồ sơ đủ rõ để hiện trường làm việc và chủ đầu tư kiểm soát được phát sinh.",
-      en: "H2Q takes design from investment brief to IFC documents. Each option is checked for buildability, structure–MEP interfaces, long-lead procurement and later operating cost. The aim is documentation clear enough for site work and for owners to control variations.",
+      vi: "H2Q nhận gói thiết kế từ brief đầu tư đến hồ sơ thi công (IFC). Mỗi phương án được kiểm tra: có thi công được không, giao diện kết cấu–MEP thế nào, vật tư dài ngày mua khi nào, và chi phí vận hành sau này ra sao. Mục tiêu là hồ sơ đủ rõ để hiện trường làm việc — và chủ đầu tư kiểm soát được phát sinh.",
+      en: "H2Q takes design from investment brief to IFC documents. Each option is checked for buildability, structure–MEP interfaces, long-lead procurement and later operating cost. The aim is documentation clear enough for site work — and for owners to control variations.",
     },
     seoTitle: {
       vi: "Thiết kế kiến trúc & kỹ thuật cho chủ đầu tư | H2Q",
@@ -141,16 +141,16 @@ export const services: ServiceItem[] = [
     pillar: "build",
     title: { vi: "Thi công tổng thầu / hạng mục", en: "Main & trade construction" },
     headline: {
-      vi: "Thi công theo mốc — tiến độ và chất lượng có số liệu",
-      en: "Milestone-based construction — schedule and quality with numbers",
+      vi: "Thi công theo mốc — tiến độ và chất lượng có số",
+      en: "Build to milestones — schedule and quality with numbers",
     },
     summary: {
-      vi: "Nhận tổng thầu hoặc gói hạng mục dân dụng–công nghiệp; an toàn hiện trường và báo cáo tiến độ theo tuần.",
-      en: "Main contract or civil–industrial trade packages; site safety and weekly progress reporting.",
+      vi: "Tổng thầu hoặc gói hạng mục dân dụng–công nghiệp; an toàn hiện trường và báo cáo tiến độ theo tuần.",
+      en: "Main contract or civil–industrial trade packages; site safety and weekly progress reports.",
     },
     body: {
-      vi: "H2Q tổ chức thi công với nhịp báo cáo cố định: tỷ lệ hoàn thành theo gói, ảnh hiện trường có chú thích, danh mục rủi ro còn mở kèm người phụ trách. An toàn lao động và nghiệm thu từng hạng mục là điều kiện để chuyển giai đoạn, không phải phần phụ lục.",
-      en: "H2Q runs construction with a fixed reporting rhythm: completion by package, captioned site photos, and an open risk list with owners. Occupational safety and trade acceptance are stage gates, not appendix items.",
+      vi: "H2Q tổ chức thi công với nhịp báo cáo cố định: tỷ lệ hoàn thành theo gói, ảnh hiện trường có chú thích, danh mục rủi ro còn mở kèm người phụ trách. An toàn lao động và nghiệm thu từng hạng mục là điều kiện để chuyển giai đoạn — không phải phần phụ lục.",
+      en: "H2Q runs construction with a fixed reporting rhythm: completion by package, captioned site photos, and an open risk list with owners. Safety and trade acceptance are stage gates — not appendix items.",
     },
     seoTitle: {
       vi: "Thi công xây dựng dân dụng & công nghiệp | H2Q",
@@ -271,16 +271,16 @@ export const services: ServiceItem[] = [
     pillar: "pm",
     title: { vi: "Quản lý dự án (PM / PMC)", en: "Project management (PM / PMC)" },
     headline: {
-      vi: "Một đầu mối điều phối phạm vi, ngân sách và rủi ro",
-      en: "One desk to coordinate scope, budget and risk",
+      vi: "Một đầu mối cho phạm vi, ngân sách và rủi ro",
+      en: "One desk for scope, budget and risk",
     },
     summary: {
-      vi: "Điều phối thiết kế–thầu phụ–nghiệm thu; kiểm soát phát sinh cho chủ đầu tư.",
-      en: "Coordinate design–trades–acceptance; control variations for the owner.",
+      vi: "Điều phối thiết kế–thầu phụ–nghiệm thu; giúp chủ đầu tư kiểm soát phát sinh.",
+      en: "Coordinate design, trades and acceptance; help the owner control variations.",
     },
     body: {
-      vi: "Khi dự án có nhiều tư vấn và thầu phụ, rủi ro lớn là thông tin phân mảnh. H2Q nhận vai trò PM/PMC: dựng RACI, lịch tổng hợp, quy trình duyệt phát sinh và báo cáo điều hành ngắn — đủ để ban quản lý ra quyết định đúng lúc.",
-      en: "With many consultants and trades, the main risk is fragmented information. H2Q takes PM/PMC: RACI, an integrated schedule, variation approval and short management reports — enough for timely decisions.",
+      vi: "Khi dự án có nhiều tư vấn và thầu phụ, rủi ro lớn nhất thường là thông tin bị phân mảnh. H2Q nhận vai trò PM/PMC: phân công rõ, lịch tổng, quy trình duyệt phát sinh và báo cáo điều hành ngắn — đủ để ban quản lý quyết định đúng lúc.",
+      en: "With many consultants and trades, the main risk is often fragmented information. H2Q takes PM/PMC: clear ownership, an integrated schedule, variation approval and short management reports — enough for timely decisions.",
     },
     seoTitle: {
       vi: "Quản lý dự án xây dựng PM/PMC | H2Q",
@@ -401,11 +401,11 @@ export const services: ServiceItem[] = [
     pillar: "structure",
     title: { vi: "Kết cấu & hạ tầng khuôn viên", en: "Structure & on-plot infrastructure" },
     headline: {
-      vi: "Kết cấu BTCT và hạ tầng kỹ thuật đồng bộ với công năng sử dụng",
-      en: "RC structure and technical infrastructure aligned with building use",
+      vi: "Kết cấu BTCT và hạ tầng kỹ thuật khớp công năng sử dụng",
+      en: "RC structure and utilities matched to how the building is used",
     },
     summary: {
-      vi: "Nền móng, bê tông cốt thép, đường nội bộ và hạ tầng kỹ thuật trong ranh giới dự án.",
+      vi: "Nền móng, bê tông cốt thép, đường nội bộ và hạ tầng kỹ thuật trong khuôn viên.",
       en: "Foundations, reinforced concrete, internal roads and on-plot utilities.",
     },
     body: {
@@ -531,12 +531,12 @@ export const services: ServiceItem[] = [
     pillar: "mep",
     title: { vi: "MEP — điện, nước, HVAC", en: "MEP — electrical, plumbing, HVAC" },
     headline: {
-      vi: "Hệ kỹ thuật gắn với lịch kết cấu và hoàn thiện",
+      vi: "Hệ kỹ thuật neo với lịch kết cấu và hoàn thiện",
       en: "Technical systems timed with structure and fit-out",
     },
     summary: {
-      vi: "Thiết kế phối hợp và thi công điện–nước–HVAC theo zone; nghiệm thu hệ trước khi đóng trần.",
-      en: "Coordinated design and install of electrical–plumbing–HVAC by zone; system acceptance before ceiling close.",
+      vi: "Phối hợp và thi công điện–nước–HVAC theo khu; nghiệm thu hệ trước khi đóng trần.",
+      en: "Coordinated electrical–plumbing–HVAC by zone; accept systems before ceiling close.",
     },
     body: {
       vi: "MEP thường là nơi phát sinh sửa chữa đắt. H2Q ưu tiên rà soát va chạm (clash review) sớm, lịch treo ống–đi dây theo tầng/zone, và nghiệm thu từng hệ trước khi đóng trần. Mục tiêu: hệ thống chạy ổn khi đưa vào sử dụng, không chỉ “đã lắp xong”.",
@@ -661,12 +661,12 @@ export const services: ServiceItem[] = [
     pillar: "fitout",
     title: { vi: "Hoàn thiện & fit-out", en: "Fit-out & finishes" },
     headline: {
-      vi: "Hoàn thiện theo mẫu đã chốt — đúng lịch đưa vào sử dụng",
-      en: "Finishes to locked samples — on the occupation date",
+      vi: "Hoàn thiện theo mẫu đã chốt — đúng ngày đưa vào dùng",
+      en: "Finishes to locked samples — ready on occupation day",
     },
     summary: {
-      vi: "Hoàn thiện nội thất, mặt dựng nhẹ và bàn giao theo checklist vận hành từng khu vực.",
-      en: "Interior finishes, light facade works and handover against area operating checklists.",
+      vi: "Hoàn thiện nội thất, mặt dựng nhẹ và bàn giao theo checklist vận hành từng khu.",
+      en: "Interior finishes, light facade works and handover against area checklists.",
     },
     body: {
       vi: "Fit-out là phần người dùng nhìn thấy rõ nhất. H2Q khóa mẫu vật liệu, quản lý danh mục tồn (snag) theo zone và bàn giao theo phòng/khu. Mục tiêu: ngày đưa vào sử dụng là ngày dùng được, không phải ngày “gần xong”.",
@@ -791,12 +791,12 @@ export const services: ServiceItem[] = [
     pillar: "handover",
     title: { vi: "Nghiệm thu & bàn giao", en: "Acceptance & handover" },
     headline: {
-      vi: "Hồ sơ bàn giao đầy đủ — vận hành giai đoạn đầu có căn cứ",
-      en: "Complete handover documents — early operations with a clear base",
+      vi: "Hồ sơ bàn giao đủ — vận hành giai đoạn đầu có căn cứ",
+      en: "Complete handover pack — early operations with a clear base",
     },
     summary: {
-      vi: "Hồ sơ hoàn công, bảo hành, hướng dẫn vận hành và hỗ trợ giai đoạn đầu sau nghiệm thu.",
-      en: "As-built documents, warranties, operating guidance and support in the first period after acceptance.",
+      vi: "Hồ sơ hoàn công, bảo hành, hướng dẫn vận hành và hỗ trợ những tuần đầu sau nghiệm thu.",
+      en: "As-builts, warranties, operating notes and support in the first weeks after acceptance.",
     },
     body: {
       vi: "Bàn giao thiếu hồ sơ làm chủ đầu tư khó vận hành dù thi công đã xong. H2Q chuẩn bị bộ hồ sơ bàn giao: hoàn công (as-built), biên bản nghiệm thu, ma trận bảo hành và hướng dẫn vận hành ngắn — để ban vận hành biết hệ nào bảo hành đến khi nào và liên hệ ai khi sự cố.",

@@ -59,7 +59,7 @@ export function PillarsSection({ locale }: { locale: Locale }) {
           href={pathFor(locale, "services")}
           className="inline-flex border border-border px-5 py-2.5 text-sm font-medium text-foreground transition hover:border-primary/60"
         >
-          {locale === "vi" ? "Xem tất cả dịch vụ" : "View all services"}
+          {copy.pillarsIntro.viewAll}
         </Link>
       </div>
     </section>

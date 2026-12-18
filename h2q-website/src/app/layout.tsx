@@ -20,7 +20,7 @@ export const metadata: Metadata = {
     template: "%s · H2Q",
   },
   description:
-    "CÔNG TY CỔ PHẦN TƯ VẤN THIẾT KẾ VÀ XÂY DỰNG H2Q — H2Q DESIGN & CONSTRUCTION.",
+    "CÔNG TY CỔ PHẦN TƯ VẤN THIẾT KẾ VÀ XÂY DỰNG H2Q — thiết kế, thi công và quản lý dự án cho chủ đầu tư. HONESTY · HARDWORK · QUALITY. 0858 321 321 · 172 Phú Diễn, Hà Nội · www.h2q.com.vn",
 };
 
 export default function RootLayout({

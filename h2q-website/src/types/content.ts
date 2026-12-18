@@ -67,8 +67,9 @@ export interface ProjectItem {
   sector: LocalizedString;
   pillars: ServicePillar[];
   location: LocalizedString;
-  year: number;
-  areaM2: number;
+  year: number | null;
+  /** Null when real area is not yet confirmed — UI shows em dash. */
+  areaM2: number | null;
   valueLabel: LocalizedString;
   coverImage: string;
   featured: boolean;
@@ -104,7 +105,7 @@ export interface SiteCopy {
     sub: string;
   };
   stats: Array<{ value: number; suffix: string; label: string }>;
-  pillarsIntro: { title: string; sub: string };
+  pillarsIntro: { title: string; sub: string; viewAll: string };
   capabilitiesIntro: { title: string; sub: string };
   capabilities: Array<{ title: string; detail: string; value: string }>;
   sectorsIntro: { title: string; sub: string };
@@ -131,6 +132,8 @@ export interface SiteCopy {
   };
   footer: {
     blurb: string;
+    menuLabel: string;
+    contactLabel: string;
     address: string;
     phone: string;
     phoneHref: string;
@@ -156,6 +159,11 @@ export interface SiteCopy {
       work: string;
       outcome: string;
       facts: string;
+      location: string;
+      year: string;
+      area: string;
+      package: string;
+      pending: string;
     };
     serviceDetail: {
       scope: string;
