@@ -14,6 +14,12 @@ export default async function ProjectCaseEn({
   const project = getProject(slug);
   if (!project) notFound();
   const copy = getCopy(locale);
+  const yearLabel =
+    project.year != null ? String(project.year) : copy.pages.caseStudy.pending;
+  const areaLabel =
+    project.areaM2 != null
+      ? `${project.areaM2.toLocaleString("en-US")} m²`
+      : copy.pages.caseStudy.pending;
 
   return (
     <SiteShell locale={locale}>
@@ -29,7 +35,7 @@ export default async function ProjectCaseEn({
         <div className="relative mx-auto flex min-h-[42vh] max-w-6xl items-end px-4 pb-12 md:px-6">
           <div>
             <p className="text-sm text-primary">
-              {project.sector[locale]} · {project.year}
+              {project.sector[locale]} · {yearLabel}
             </p>
             <h1 className="mt-2 font-display text-4xl font-semibold md:text-5xl">
               {project.title[locale]}
@@ -56,19 +62,19 @@ export default async function ProjectCaseEn({
           </h2>
           <dl className="mt-4 space-y-3 text-sm">
             <div>
-              <dt className="text-muted">Location</dt>
+              <dt className="text-muted">{copy.pages.caseStudy.location}</dt>
               <dd>{project.location[locale]}</dd>
             </div>
             <div>
-              <dt className="text-muted">Year</dt>
-              <dd>{project.year}</dd>
+              <dt className="text-muted">{copy.pages.caseStudy.year}</dt>
+              <dd>{yearLabel}</dd>
             </div>
             <div>
-              <dt className="text-muted">Area</dt>
-              <dd>{project.areaM2.toLocaleString()} m²</dd>
+              <dt className="text-muted">{copy.pages.caseStudy.area}</dt>
+              <dd>{areaLabel}</dd>
             </div>
             <div>
-              <dt className="text-muted">Package</dt>
+              <dt className="text-muted">{copy.pages.caseStudy.package}</dt>
               <dd>{project.valueLabel[locale]}</dd>
             </div>
           </dl>

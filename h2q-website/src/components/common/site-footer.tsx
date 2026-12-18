@@ -19,7 +19,7 @@ export function SiteFooter({ locale }: { locale: Locale }) {
         </div>
         <div>
           <p className="text-xs font-medium tracking-[0.18em] text-primary uppercase">
-            Menu
+            {copy.footer.menuLabel}
           </p>
           <ul className="mt-4 space-y-2">
             {keys.map((key) => (
@@ -36,7 +36,7 @@ export function SiteFooter({ locale }: { locale: Locale }) {
         </div>
         <div>
           <p className="text-xs font-medium tracking-[0.18em] text-primary uppercase">
-            Contact
+            {copy.footer.contactLabel}
           </p>
           <ul className="mt-4 space-y-2 text-sm text-muted">
             <li>{copy.footer.address}</li>
